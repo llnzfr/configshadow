@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "configshadow"
+version = "0.1.0"
+description = "Find Python tool config files that another config file in the same folder silently shadows."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "llnzfr", email = "263035196+llnzfr@users.noreply.github.com" }]
+keywords = ["config", "pytest", "mypy", "ruff", "coverage", "ci", "cli", "linter"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.urls]
+Homepage = "https://github.com/llnzfr/configshadow"
+Issues = "https://github.com/llnzfr/configshadow/issues"
+
+[project.scripts]
+configshadow = "configshadow.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

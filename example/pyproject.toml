@@ -1,0 +1,10 @@
+[project]
+name = "example"
+version = "0.1.0"
+
+# Both tables below are never read: pytest.ini and ruff.toml win in this folder.
+[tool.pytest.ini_options]
+testpaths = ["tests/unit"]
+
+[tool.ruff]
+line-length = 120

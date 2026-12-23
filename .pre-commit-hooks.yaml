@@ -1,0 +1,6 @@
+- id: configshadow
+  name: configshadow
+  description: Check that no tool config file is silently shadowed by another.
+  entry: configshadow
+  language: python
+  pass_filenames: false
