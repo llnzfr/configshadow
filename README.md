@@ -1,4 +1,17 @@
-# configshadow
+<p align="center">
+  <img src="assets/banner.svg" alt="configshadow banner" width="100%">
+</p>
+
+<h1 align="center">configshadow</h1>
+
+<p align="center">
+  <a href="https://github.com/llnzfr/configshadow/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/llnzfr/configshadow/actions/workflows/ci.yml/badge.svg"></a>
+  <img alt="Python 3.11+" src="https://img.shields.io/badge/python-3.11%2B-3776ab?logo=python&logoColor=white">
+  <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green">
+  <img alt="Dependencies: none" src="https://img.shields.io/badge/dependencies-none-brightgreen">
+  <a href="https://github.com/llnzfr/configshadow/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/llnzfr/configshadow?style=flat&logo=github"></a>
+  <a href="https://7owy.fun"><img alt="Support on 7owy.fun" src="https://img.shields.io/badge/%E2%98%95_support-7owy.fun-ff6f91"></a>
+</p>
 
 Find the Python tool config file you think you are using, and the one that is
 actually being read.
@@ -159,3 +172,15 @@ repos:
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Support this project
+
+If this tool saves you time, you can support its development with crypto:
+
+| Coin | Address |
+| --- | --- |
+| Bitcoin (BTC) | `bc1qnj5js9852vjmumhcdaha4mnhc7xts35s72cgwj` |
+| Ethereum (ETH and EVM chains) | `0x4d294f2d6Aa0561c57BaBF7Bb232F51cC478Ccbe` |
+| Solana (SOL) | `2td52UovFixDkG745QpEkVZaACpBnH1EdDWKej9oihLy` |
+
+More about me at [7owy.fun](https://7owy.fun) · GitHub [@llnzfr](https://github.com/llnzfr).
